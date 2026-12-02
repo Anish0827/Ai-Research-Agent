@@ -1,0 +1,16 @@
+# Secrets (never commit)
+.env
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Notebooks and Colab
+.ipynb_checkpoints/
+sample_data/
+
+# OS and editor
+.DS_Store
+.vscode/
