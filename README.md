@@ -13,9 +13,7 @@ plans, chooses tools and decides when it is done.
 - **Self-correction:** tool errors are returned to the LLM as observations, so it can retry or switch tools instead of crashing.
 - **Failure injection:** set `INJECT_FAILURE=<tool_name>` to make that tool fail once, to demonstrate recovery.
 - **Structured output:** the final report is saved to `outputs/` with fixed sections.
-- **Retries:** LLM calls retry with a delay (useful for free-tier rate limits).
-
-## Architecture
+- **Retries:** LLM calls retry with a delay (useful for free-tier rate limits)
 
 ## Architecture
 
