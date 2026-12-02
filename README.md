@@ -139,6 +139,4 @@ pytest -q
 - Notes saved with `write_note` live in memory for one run only.
 - Report quality depends on search results and the LLM.
 
-## Write-up
 
-Design decisions, limitations and next steps: [docs/writeup.md](docs/writeup.md)
